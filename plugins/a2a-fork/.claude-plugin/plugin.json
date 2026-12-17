@@ -1,0 +1,8 @@
+{
+  "name": "a2a-fork",
+  "version": "0.4.0",
+  "description": "지금 Claude Code 세션을 fork 해 A2A(Agent2Agent) 서버로 띄운다. a2a CLI 같은 클라이언트가 이 세션의 맥락을 가진 에이전트와 통신한다. 기본 쓰기 허용·0.0.0.0(LAN 사설 대역 허용), --read-only 로 읽기 전용.",
+  "author": { "name": "mirwing" },
+  "license": "Apache-2.0",
+  "keywords": ["a2a", "agent2agent", "fork", "server"]
+}

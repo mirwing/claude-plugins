@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "mirwing-plugins",
+  "description": "개인 Claude Code 플러그인 모음",
+  "owner": { "name": "mirwing" },
+  "plugins": [
+    {
+      "name": "a2a-fork",
+      "source": "./plugins/a2a-fork",
+      "category": "development",
+      "description": "지금 Claude Code 세션을 fork 해 A2A(Agent2Agent) 서버로 띄운다. 기본 쓰기 허용·0.0.0.0(LAN 사설 대역 허용), --read-only 로 읽기 전용.",
+      "version": "0.4.0"
+    }
+  ]
+}
